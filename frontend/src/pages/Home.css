@@ -1,0 +1,86 @@
+.home-page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-section {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero-title {
+  /* Mantém em uma única linha e ajusta responsivamente */
+  font-size: clamp(1.4rem, 4vw, 2.5rem);
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hero-subtitle {
+  /* Mantém em uma única linha e ajusta responsivamente */
+  font-size: clamp(0.9rem, 1.8vw, 1.2rem);
+  color: #7f8c8d;
+  margin-bottom: 3rem;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.features-grid {
+  /* Mantém SEMPRE em uma única linha com 4 colunas que encolhem conforme necessário */
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.feature-icon {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-card h3 {
+  color: #2c3e50;
+  margin-bottom: 0.75rem;
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  font-weight: 600;
+}
+
+.feature-card p {
+  color: #7f8c8d;
+  line-height: 1.5;
+  font-size: clamp(0.8rem, 1vw, 0.9rem);
+  margin: 0;
+}
+
+/* Removidos breakpoints que causavam quebra em múltiplas linhas. Mantemos uma linha sempre. */
